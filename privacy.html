@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Shopify App Review Miner &amp; Pain-Point Exporter</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 16px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+        color: #1f2937;
+        background: #f8fafc;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 32px;
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 1.6rem;
+        color: #0f172a;
+      }
+      h2 {
+        margin-top: 1.5rem;
+        font-size: 1.15rem;
+        color: #065f46;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      .meta {
+        font-size: 0.9rem;
+        color: #64748b;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>Extension:</strong> Shopify App Review Miner &amp; Pain-Point Exporter (v1.0.0)<br />
+        <strong>Effective Date:</strong> December 27, 2026
+      </p>
+
+      <p>
+        Your privacy matters. This extension is built with a local-first, zero-backend architecture.
+        There are no analytics trackers, advertising scripts, or third-party AI APIs bundled in this
+        extension.
+      </p>
+
+      <h2>1. Data Processing (100% Local)</h2>
+      <p>
+        All public review parsing, keyword-based pain-point tagging, filtering, Markdown report
+        generation, competitor snapshot comparisons, and CSV/JSON/TSV exports run entirely inside
+        your browser. Review data is never sent to our servers.
+      </p>
+
+      <h2>2. Data Collection &amp; Storage</h2>
+      <ul>
+        <li>We do <strong>not</strong> collect, store, rent, or sell your personal information.</li>
+        <li>
+          Optional saved app snapshots (summary counts for up to 5 apps) and your Pro license
+          status are stored locally on your device via Chrome's <code>chrome.storage.local</code>
+          API and can be cleared at any time.
+        </li>
+      </ul>
+
+      <h2>3. Network Connections</h2>
+      <p>The extension only communicates with two external hosts, strictly when needed:</p>
+      <ul>
+        <li>
+          <strong><code>https://apps.shopify.com/*</code></strong> — Accessed only when you click
+          <em>Fetch Reviews</em> on a Shopify App Store listing or reviews page you opened.
+        </li>
+        <li>
+          <strong><code>https://api.gumroad.com/*</code></strong> — Accessed only if you enter a
+          Pro license key (and at most once every 24 hours thereafter to revalidate that key via
+          Gumroad's official license verification API).
+        </li>
+      </ul>
+
+      <h2>4. Terms Compliance</h2>
+      <p>
+        This tool only reads publicly visible reviews triggered by user action. Users are
+        responsible for complying with Shopify's Terms of Service and applicable laws when using
+        exported data.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        For privacy questions or support inquiries, please contact the publisher via the official
+        listing page on the Chrome Web Store or Microsoft Edge Add-ons store.
+      </p>
+    </main>
+  </body>
+</html>
